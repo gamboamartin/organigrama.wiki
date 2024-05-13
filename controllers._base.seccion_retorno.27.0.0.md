@@ -32,7 +32,6 @@ private function seccion_retorno(string $tabla): string|array
 
 ### Ejemplos
 ```php
-```php
 // Ejemplo 1: Nombre de tabla válido
 $tabla1 = 'mi_tabla';
 $resultado1 = seccion_retorno($tabla1);
